@@ -1,10 +1,10 @@
 [
   {
-    "objectID": "homework.html",
-    "href": "homework.html",
-    "title": "Problem sets",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Linear Algebra",
     "section": "",
-    "text": "Problem set 1\n    \n        📄 Problems\n    \n    Операции с матрицами и векторами. Векторные пространства. Теоретические свойства наборов векторов.\n\n    Problem set 2\n    \n        📄 Problems\n    \n    Системы линейных уравнений. Использование ступенчатой формы для анализа свойств набора векторов.\n\nNo matching items"
+    "text": "Lectures\nProblem sets"
   },
   {
     "objectID": "program.html",
@@ -21,10 +21,10 @@
     "text": "📄 Slides (RU)\n    \n    Введение. Матрицы и векторы. Основные операции.\n\n    \n    \n        📄 Slides (RU)\n    \n    Векторное пространство. Линейная комбинация и оболочка.\n\n    \n    \n        📄 Slides (RU)\n    \n    Линейная зависимость и независимость. Базис.\n\n    \n    \n        📄 Slides (RU) • 📝 Notes\n    \n    Системы линейных уравнений.\n\n    \n    \n        📄 Slides (RU) • 📝 Notes\n    \n    СЛУ для анализа векторов.\n\nNo matching items"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Linear Algebra",
+    "objectID": "homework.html",
+    "href": "homework.html",
+    "title": "Problem sets",
     "section": "",
-    "text": "Lectures\nProblem sets"
+    "text": "Problem set 1\n    \n        📄 Problems\n    \n    Операции с матрицами и векторами. Векторные пространства. Теоретические свойства наборов векторов.\n\n    Problem set 2\n    \n        📄 Problems\n    \n    Системы линейных уравнений. Использование ступенчатой формы для анализа свойств набора векторов.\n\nNo matching items"
   }
 ]
