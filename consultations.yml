@@ -5,3 +5,7 @@
 - title: Базисы и координаты. Переходы между базисами.
   number: 2
   notes: /notes/cons_ps_3_notes.pdf
+
+- title: Линейные отображения и их матрицы.
+  number: 3
+  notes: /notes/cons_ps_4_notes.pdf

@@ -30,3 +30,8 @@
   number: 9-10
   slides_ru: /lectures/lecture_9.pdf
   notes: /notes/lecture_9_notes.pdf
+
+- title: Скалярное произведение и ортогональность. Спектральное разложение. Мотивация для SVD.
+  number: 12
+  slides_ru: /lectures/lecture_12.pdf
+  notes: /notes/lecture_12_notes.pdf

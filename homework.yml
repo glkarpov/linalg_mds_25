@@ -9,3 +9,7 @@
 - title: Базисы и координаты. Переходы между базисами.
   number: 3
   problem_sets: /assignments/problem_set_3.pdf
+
+- title: Линейные отображения и их матрицы.
+  number: 4
+  problem_sets: /assignments/problem_set_4.pdf
