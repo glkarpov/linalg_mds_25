@@ -96,34 +96,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-consultations .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-title','listing-number','listing-notes',{ data: ['index'] },{ data: ['categories'] }],
-      
-      searchColumns: ["listing-title","listing-number","listing-notes"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-consultations'] = new List('listing-consultations', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -259,40 +231,7 @@ window.Quarto = {
 
 </section>
 
-<div class="quarto-listing quarto-listing-container-custom" id="listing-consultations">
-
-    <h3 class="anchored">Consultation 1</h3>
-    <p>
-        <a href="./notes/cons_ps_2_notes.pdf">📝 Notes</a>
-    </p>
-    <p>Системы линейных уравнений. Использование ступенчатой формы для анализа свойств набора векторов.</p>
-
-    <h3 class="anchored">Consultation 2</h3>
-    <p>
-        <a href="./notes/cons_ps_3_notes.pdf">📝 Notes</a>
-    </p>
-    <p>Базисы и координаты. Переходы между базисами.</p>
-
-    <h3 class="anchored">Consultation 3</h3>
-    <p>
-        <a href="./notes/cons_ps_4_notes.pdf">📝 Notes</a>
-    </p>
-    <p>Линейные отображения и их матрицы.</p>
-
-    <h3 class="anchored">Consultation 4</h3>
-    <p>
-        <a href="./notes/cons_4_pt1.pdf">📝 Notes</a>
-    </p>
-    <p>Часть 1.Линейные отображения и их матрицы.</p>
-
-    <h3 class="anchored">Consultation 4</h3>
-    <p>
-        <a href="./notes/cons_4_pt2.pdf">📝 Notes</a>
-    </p>
-    <p>Часть 2. Решения некоторых вариантов контрольной работы.</p>
-
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -365,7 +304,7 @@ window.Quarto = {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/linalg-fcs\.edu\.glebkarpov\.com");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
