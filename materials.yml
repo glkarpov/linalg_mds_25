@@ -30,10 +30,12 @@
   number: 9-10
   slides_ru: /lectures/lecture_9.pdf
   notes: /notes/lecture_9_notes.pdf
+  mind_map: /materials/basis_change_mind_map.pdf
 
 - title: Изменение матрицы линейного отображения при изменении базисов.
   number: 11
   slides_ru: /lectures/lecture_11.pdf
+  mind_map: /materials/ltm_change_mind_map.pdf
 
 - title: Скалярное произведение и ортогональность. Спектральное разложение. Мотивация для SVD.
   number: 12
